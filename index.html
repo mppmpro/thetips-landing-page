@@ -678,7 +678,7 @@ body{background:var(--v20-ivory);color:var(--v20-ink)}
 .site-header{background:var(--v20-sand)!important;color:var(--v20-ink)!important;border-bottom:1px solid rgba(80,52,38,.08)!important;min-height:78px!important;height:78px!important}
 .site-header .header-left a,.site-header .header-right a{color:var(--v20-ink)!important}
 .site-header .brand-logo img{max-height:68px!important}
-.brand-world{background-color:var(--v20-ivory)!important;background-image:url("assets/thetips-hero-mapa-mundi-v20.webp")!important;background-size:cover!important;background-position:center center!important;min-height:480px!important;display:flex!important;justify-content:center!important;align-items:center!important;padding:50px clamp(20px,5vw,85px)!important}
+.brand-world{background-color:var(--v20-ivory)!important;background-image:url("assets/thetips-hero-mapa-mundi-bege.webp")!important;background-size:cover!important;background-position:center center!important;min-height:480px!important;display:flex!important;justify-content:center!important;align-items:center!important;padding:50px clamp(20px,5vw,85px)!important}
 .brand-world::after{background:rgba(250,246,239,.23)!important;pointer-events:none}
 .brand-world .intro-copy{position:relative!important;z-index:2!important;max-width:1050px!important;width:100%!important;margin:0 auto!important;padding:22px 20px 24px!important;text-align:center!important;transform:none!important;min-height:auto!important;flex:0 1 auto!important;flex-basis:auto!important;align-items:center!important}
 .brand-world h1{color:var(--v20-ink)!important;font-size:clamp(43px,4.65vw,70px)!important;line-height:1.08!important;letter-spacing:-.048em!important;margin:0 auto 18px!important;max-width:1080px!important}
@@ -770,7 +770,27 @@ body{background:var(--v20-ivory);color:var(--v20-ink)}
  .faq-section{padding-top:43px!important;padding-bottom:45px!important}
  .closing{min-height:255px!important}
 }
-</style></head><body>
+</style>
+<style id="thetips-v20-footer-fullwidth">
+/* V20.1: mesma largura de fundo que as seções vizinhas; conteúdo respeita as margens editoriais. */
+.site-footer.container {
+  box-sizing:border-box!important;
+  display:flex!important;
+  width:100%!important;
+  max-width:none!important;
+  margin-left:0!important;
+  margin-right:0!important;
+  padding-left:clamp(22px,6vw,95px)!important;
+  padding-right:clamp(22px,6vw,95px)!important;
+}
+@media (max-width:700px) {
+  .site-footer.container {
+    padding-left:22px!important;
+    padding-right:22px!important;
+  }
+}
+</style>
+</head><body>
 <header class="site-header"><nav class="header-left"><a href="#colecao">A coleção</a><a href="#mapa">O mapa</a></nav><a class="wordmark brand-logo" href="#" aria-label="The Tips, início"><img src="assets/thetips-identidade-logo.svg" alt="The Tips"></a><div class="header-right"><a href="#sobre">Sobre nós</a><button class="search-trigger" aria-label="Buscar um destino" onclick="focusSearch()"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg></button></div></header>
 <main>
 <section class="brand-intro brand-world" aria-labelledby="intro-title">
