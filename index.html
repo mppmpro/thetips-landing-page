@@ -790,6 +790,117 @@ body{background:var(--v20-ivory);color:var(--v20-ink)}
   }
 }
 </style>
+
+<style id="thetips-v20-3-header-hero">
+/* V20.3: logo totalmente dentro da faixa do header;
+   hero desktop com 600px e mapa em proporção original (cover não distorce). */
+.site-header{
+  height:78px!important;
+  min-height:78px!important;
+  box-sizing:border-box!important;
+  overflow:visible;
+}
+.site-header .brand-logo{
+  display:flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+  width:74px!important;
+  height:64px!important;
+  min-height:0!important;
+  max-height:64px!important;
+  padding:0!important;
+  margin:0!important;
+  line-height:0!important;
+  align-self:center!important;
+  overflow:hidden!important;
+}
+.site-header .brand-logo img{
+  display:block!important;
+  width:100%!important;
+  height:100%!important;
+  max-width:74px!important;
+  max-height:64px!important;
+  object-fit:contain!important;
+  object-position:center!important;
+}
+@media (min-width:901px){
+  .brand-world{
+    box-sizing:border-box!important;
+    min-height:600px!important;
+    height:600px!important;
+    padding-top:55px!important;
+    padding-bottom:55px!important;
+    background-size:cover!important;
+    background-position:center center!important;
+    background-repeat:no-repeat!important;
+  }
+}
+@media (min-width:701px) and (max-width:900px){
+  .brand-world{
+    box-sizing:border-box!important;
+    min-height:560px!important;
+    height:auto!important;
+    padding-top:48px!important;
+    padding-bottom:48px!important;
+    background-size:cover!important;
+    background-position:center center!important;
+  }
+}
+@media (max-width:700px){
+  .site-header{height:82px!important;min-height:82px!important;}
+  .site-header .brand-logo{
+    width:68px!important;
+    height:62px!important;
+    max-height:62px!important;
+  }
+  .site-header .brand-logo img{
+    max-width:68px!important;
+    max-height:62px!important;
+  }
+  .brand-world{
+    height:auto!important;
+    min-height:0!important;
+    background-size:cover!important;
+    background-position:center center!important;
+  }
+}
+</style>
+
+<style id="thetips-v20-4-editorial-alignment">
+/* V20.4 — restabelece eixo editorial para os TEXTOS.
+   Seções e fundos continuam full-bleed; mapas, fotografias e capa não são reduzidos. */
+@media (min-width:1200px) {
+  /* Uma única régua de 100px para navegação e áreas textuais. */
+  .site-header {padding-left:100px!important;padding-right:100px!important;}
+  #mapa .atlas-heading {padding-left:36px!important;padding-right:36px!important;}
+  #mapa .atlas-note {margin-left:36px!important;width:calc(100% - 72px)!important;}
+  #colecao .collection-heading.container {padding-left:100px!important;padding-right:100px!important;}
+  #colecao .collection-toolbar.container,
+  #colecao .extra-filters.container,
+  #colecao .carousel-cue.container,
+  #colecao .rail-footer.container {padding-left:100px!important;padding-right:100px!important;}
+  #colecao .destination-meta {padding-left:100px!important;}
+  .value-section {padding-left:100px!important;padding-right:100px!important;}
+  /* Fundo das autoras full width: foto mantém escala; texto começa a 100px. */
+  #sobre.founders-section.container {padding-left:100px!important;padding-right:100px!important;}
+  #sobre .founders-intro {padding-left:0!important;padding-right:0!important;}
+  .faq-section.container {padding-left:100px!important;padding-right:100px!important;}
+  .site-footer.container {padding-left:100px!important;padding-right:100px!important;}
+}
+@media (min-width:701px) and (max-width:1199px) {
+  .site-header {padding-left:clamp(35px,6vw,72px)!important;padding-right:clamp(35px,6vw,72px)!important;}
+  #sobre.founders-section.container {padding-left:clamp(35px,6vw,72px)!important;padding-right:clamp(35px,6vw,72px)!important;}
+  #sobre .founders-intro {padding-left:0!important;padding-right:0!important;}
+  .site-footer.container {padding-left:clamp(35px,6vw,72px)!important;padding-right:clamp(35px,6vw,72px)!important;}
+}
+@media (max-width:700px) {
+  /* No celular, usar margens pequenas, sem cortes e sem deslocar o mapa. */
+  #sobre .founders-intro {padding-left:0!important;padding-right:0!important;}
+  #sobre.founders-section.container,
+  .faq-section.container,
+  .site-footer.container {padding-left:24px!important;padding-right:24px!important;}
+}
+</style>
 </head><body>
 <header class="site-header"><nav class="header-left"><a href="#colecao">A coleção</a><a href="#mapa">O mapa</a></nav><a class="wordmark brand-logo" href="#" aria-label="The Tips, início"><img src="assets/thetips-identidade-logo.svg" alt="The Tips"></a><div class="header-right"><a href="#sobre">Sobre nós</a><button class="search-trigger" aria-label="Buscar um destino" onclick="focusSearch()"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg></button></div></header>
 <main>
