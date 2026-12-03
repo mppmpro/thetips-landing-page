@@ -901,6 +901,59 @@ body{background:var(--v20-ivory);color:var(--v20-ink)}
   .site-footer.container {padding-left:24px!important;padding-right:24px!important;}
 }
 </style>
+
+<style id="thetips-v20-5-unified-grid">
+/* V20.5 — O título "Um mundo de próximas descobertas" é a régua.
+   Todo o conteúdo se inicia no mesmo eixo horizontal, inclusive o
+   primeiro card da coleção, sua capa, sua descrição e as fotos das autoras. */
+@media (min-width:1200px) {
+  /* O mapa e sua legenda acompanham a própria chamada (x=100px). */
+  #mapa .atlas-content {margin-inline:36px!important;}
+  /* O catálogo é rolável, mas começa após a mesma margem editorial. */
+  #colecao .destination-rail {
+    padding-left:100px!important;
+    padding-right:100px!important;
+    scroll-padding-left:100px!important;
+  }
+  #colecao .destination-stage {
+    justify-content:flex-start!important;
+    padding-left:0!important;
+  }
+  #colecao .destination-stage .stage-label {left:0!important;}
+  #colecao .destination-meta {
+    padding-left:0!important;
+    padding-right:24px!important;
+  }
+  /* Cabeçalho, fotos e textos compartilham o mesmo x=100px. */
+  #sobre .founders-photos,
+  #sobre .founder-card:first-child .founder-portrait {margin-left:0!important;}
+}
+@media (min-width:701px) and (max-width:1199px) {
+  /* Neste intervalo, todas as chamadas usam o mesmo gutter fluido. */
+  #mapa .atlas-heading {padding-left:calc(clamp(35px,6vw,72px) - 35px)!important; padding-right:calc(clamp(35px,6vw,72px) - 35px)!important;}
+  #mapa .atlas-content {margin-inline:calc(clamp(35px,6vw,72px) - 35px)!important;}
+  #colecao .destination-rail {
+    padding-left:clamp(35px,6vw,72px)!important;
+    padding-right:clamp(35px,6vw,72px)!important;
+    scroll-padding-left:clamp(35px,6vw,72px)!important;
+  }
+  #colecao .destination-stage {justify-content:flex-start!important;padding-left:0!important;}
+  #colecao .destination-stage .stage-label {left:0!important;}
+  #colecao .destination-meta {padding-left:0!important;padding-right:20px!important;}
+}
+@media (max-width:700px) {
+  /* Conteúdo útil alinhado; capa centralizada no card para leitura mobile. */
+  #colecao .destination-rail {
+    padding-left:23px!important;
+    padding-right:23px!important;
+    scroll-padding-left:23px!important;
+  }
+  #colecao .destination-meta {padding-left:14px!important;padding-right:14px!important;}
+}
+/* Mais continuidade entre a apresentação das autoras e a primeira foto. */
+#sobre.founders-section {row-gap:25px!important;}
+#sobre .founder-card:first-child {padding-top:17px!important;}
+</style>
 </head><body>
 <header class="site-header"><nav class="header-left"><a href="#colecao">A coleção</a><a href="#mapa">O mapa</a></nav><a class="wordmark brand-logo" href="#" aria-label="The Tips, início"><img src="assets/thetips-identidade-logo.svg" alt="The Tips"></a><div class="header-right"><a href="#sobre">Sobre nós</a><button class="search-trigger" aria-label="Buscar um destino" onclick="focusSearch()"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg></button></div></header>
 <main>
